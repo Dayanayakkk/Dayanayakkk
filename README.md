@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently RVU Banglore Student<br>👯 I'm Still a beginner<br>I need to be a expert<br>
+🔭 currently engineering at rvu ban<br>👯 I'm Still a beginner<br>I need to be a expert<br>
 
 
 ## 🌐 Socials:
