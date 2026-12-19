@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 currently engineering at rvu ban<br>👯 I'm Still a beginner<br>I need to be a expert<br>
+🔭 Currently pursuing Engineering at RV University, Bengaluru<br>👯 I'm Still a beginner<br>I need to be a expert<br>
 
 
 ## 🌐 Socials:
